@@ -5,7 +5,7 @@
   <a href="https://visualstudio.microsoft.com/"><img src="https://img.shields.io/badge/IDE-Visual%20Studio-5C2D91" alt="Visual Studio" /></a>
 </p>
 
-A C++ console exercise that writes a line to `test.txt` with `fstream` and reads it back.
+A C++ file I/O practice project (Visual Studio): a console exercise that writes a line to `test.txt` with `fstream` and reads it back. Created December 2021.
 
 ## Build
 
