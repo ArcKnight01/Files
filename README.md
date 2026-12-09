@@ -6,7 +6,7 @@
   <a href="https://www.microsoft.com/windows"><img src="https://img.shields.io/badge/platform-Windows-0078D6" alt="Windows" /></a>
 </p>
 
-Console program that writes a line to `test.txt` and reads it back with `fstream`.
+A C++ file I/O practice project (Visual Studio): a console program that writes a line to `test.txt` and reads it back with `fstream`. Created December 2021.
 
 **Repository:** [github.com/ArcKnight01/Files](https://github.com/ArcKnight01/Files)
 
