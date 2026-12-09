@@ -16,7 +16,6 @@
 - [File Structure](#file-structure)
 - [Key Files](#key-files)
 - [Authors and Contributors](#authors-and-contributors)
-- [Notes](#notes)
 
 A C++ file I/O practice project (Visual Studio).
 
@@ -61,11 +60,3 @@ Files/
 ## Authors and Contributors
 
 - [ArcKnight01](https://github.com/ArcKnight01): Repository owner.
-
-## Notes
-
-- Tracked project files are currently deleted from the working tree (unstaged); this README describes the committed `HEAD` contents.
-
-## Notes
-
-- The README from before the coding-standards reformat is kept as [`README_OLD.md`](README_OLD.md).
