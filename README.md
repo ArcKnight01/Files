@@ -1,0 +1,40 @@
+<h1 align="center">Files</h1>
+
+<p align="center">
+  <a href="https://isocpp.org/"><img src="https://img.shields.io/badge/language-C%2B%2B-00599C" alt="C++" /></a>
+  <a href="https://visualstudio.microsoft.com/"><img src="https://img.shields.io/badge/IDE-Visual%20Studio-5C2D91" alt="Visual Studio" /></a>
+</p>
+
+A C++ console exercise that writes a line to `test.txt` with `fstream` and reads it back.
+
+## Build
+
+Open `Files.sln` in Visual Studio and build. (Source files are tracked in git but deleted from this working copy; restore them from `HEAD` first.)
+
+## File Structure
+
+Tracked in git at `HEAD`:
+
+```text
+Files/
+├── Files/
+│   ├── Files.vcxproj
+│   ├── Files.vcxproj.filters
+│   ├── ReadingFiles.cpp
+│   └── test.txt
+├── Files.sln
+└── README.md
+```
+
+## Key Files
+
+- `Files/ReadingFiles.cpp`: Program entry point; file write/read example.
+- `Files/test.txt`: Text file written and read by the program.
+
+## References
+
+- [GitHub repository](https://github.com/ArcKnight01/Files)
+
+## Authors and Contributors
+
+- [Aidan Carrier](https://github.com/ArcKnight01): Author.
