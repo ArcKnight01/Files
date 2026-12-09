@@ -5,7 +5,17 @@
   <a href="https://visualstudio.microsoft.com/"><img src="https://img.shields.io/badge/IDE-Visual%20Studio-5C2D91" alt="Visual Studio" /></a>
 </p>
 
-A C++ file I/O practice project (Visual Studio): a console exercise that writes a line to `test.txt` with `fstream` and reads it back. Created December 2021.
+## Table of Contents
+
+- [Build](#build)
+- [File Structure](#file-structure)
+- [Key Files](#key-files)
+- [References](#references)
+- [Authors and Contributors](#authors-and-contributors)
+
+A C++ file I/O practice project (Visual Studio).
+
+Created December 2021.
 
 ## Build
 
@@ -38,3 +48,7 @@ Files/
 ## Authors and Contributors
 
 - [Aidan Carrier](https://github.com/ArcKnight01): Author.
+
+## Notes
+
+- The README from before the coding-standards reformat is kept as [`README_OLD.md`](README_OLD.md).
