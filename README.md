@@ -6,9 +6,21 @@
   <a href="https://www.microsoft.com/windows"><img src="https://img.shields.io/badge/platform-Windows-0078D6" alt="Windows" /></a>
 </p>
 
-A C++ file I/O practice project (Visual Studio): a console program that writes a line to `test.txt` and reads it back with `fstream`. Created December 2021.
-
 **Repository:** [github.com/ArcKnight01/Files](https://github.com/ArcKnight01/Files)
+
+## Table of Contents
+
+- [Installation](#installation)
+- [Build](#build)
+- [Usage](#usage)
+- [File Structure](#file-structure)
+- [Key Files](#key-files)
+- [Authors and Contributors](#authors-and-contributors)
+- [Notes](#notes)
+
+A C++ file I/O practice project (Visual Studio).
+
+Created December 2021.
 
 ## Installation
 
@@ -53,3 +65,7 @@ Files/
 ## Notes
 
 - Tracked project files are currently deleted from the working tree (unstaged); this README describes the committed `HEAD` contents.
+
+## Notes
+
+- The README from before the coding-standards reformat is kept as [`README_OLD.md`](README_OLD.md).
